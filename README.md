@@ -1,92 +1,92 @@
 # 🥛 Milk Society Audit Report Generator
+### பால் சங்க தணிக்கை அறிக்கை உருவாக்கி
 
-> **Releases-only repository** — source code is private.  
-> Download the latest APK below and install it on your Android phone.
-
----
-
-## 📱 Android App
-
-| Version | Date | Download |
-|---------|------|----------|
-| **v1.0.0** | 2026-11-29 | [milk-audit-v1.0.0-debug.apk](../../releases/tag/v1.0.0) |
-
-### Install (Sideload)
-1. On your Android phone go to **Settings → Security → Install unknown apps** and enable it for your file manager or browser.
-2. Download the APK from the [Releases page](../../releases).
-3. Tap the downloaded file and follow the prompts.
-4. Or install via USB with ADB:
-   ```
-   adb install milk-audit-v1.0.0-debug.apk
-   ```
-
-### Requirements
-- Android **8.0 (API 26)** or higher
-- ~40 MB free storage
-- No internet permission — all data stays on your device
+> **Android app for Tamil Nadu Milk Producer Co-operative Society audits.**  
+> Generate R&C, Trading, P&L, Balance Sheet, Schedules 1–8, Union sheets and PDF/Excel reports — fully bilingual Tamil & English, works completely offline.
 
 ---
 
-## 🖥️ Desktop App (Windows)
+## 📲 Download & Install
 
-> **Coming soon** — Compose Desktop build in progress.  
-> Will support Windows 10/11 (64-bit), Tamil/English bilingual, reads/writes the same `.msar` backup files as the Android app.
+### ⬇️ [TAP HERE TO DOWNLOAD THE APP (v1.0.0)](https://github.com/Imagiyy/milk-audit-releases/releases/download/v1.0.0/milk-audit-v1.0.0-debug.apk)
 
----
-
-## ✨ Features
-
-| Feature | Detail |
-|---------|--------|
-| **Societies & Years** | Manage multiple milk societies; open/close financial years |
-| **Opening Wizard** | Step-by-step opening balance entry |
-| **Milk Data** | Daily member-wise milk collection entry |
-| **Day Book** | Cash/bank transaction register |
-| **Bank Transactions** | Bank ledger with reconciliation |
-| **Union Calculations** | Union levy, incentive & deduction workings |
-| **Schedules 1–8** | Full schedule workings per MPCS norms |
-| **Stock & Manual Heads** | Stock register and manual accounting entries |
-| **Statements** | R&C, Trading, P&L, Balance Sheet with comparatives |
-| **Check Centre** | 20+ automated audit checks with deep links to sources |
-| **PDF Export** | Bilingual Tamil/English audit report PDF |
-| **Excel Export** | Full workbook with formulas for all statements |
-| **Backup / Restore** | Rolling local `.msar` backups + password-protected portable export |
-| **App Lock** | PIN + biometric (fingerprint/face) |
-| **Bilingual UI** | Switch between Tamil / English / Bilingual at any time |
+> **கீழே உள்ள லிங்கை தட்டி APK ஐ பதிவிறக்கவும்**
 
 ---
 
-## 🗂️ Backup Files (.msar)
+### How to install on Android — Android இல் நிறுவுவது எப்படி
 
-`.msar` files are **device-bound rolling backups** by default.  
-Use **Settings → Export Encrypted Backup** to create a **password-protected `.msar`** that can be moved to any device or used as an archive.
+**Step 1 — Enable unknown sources / அனுமதி கொடுக்கவும்**
+> Settings → Security → **Install unknown apps** → turn ON for your browser or file manager  
+> அமைப்புகள் → பாதுகாப்பு → **அறியப்படாத ஆப்ஸ் நிறுவு** → இயக்கவும்
 
-> ⚠️ Local rolling backups are tied to this device and app install.  
-> Only the exported password-protected `.msar` can be restored on a different device.
+**Step 2 — Download / பதிவிறக்கம்**
+> Tap the download link above. The file `milk-audit-v1.0.0-debug.apk` will save to your Downloads folder.  
+> மேலே உள்ள லிங்கை தட்டவும். கோப்பு உங்கள் Downloads கோப்புறையில் சேமிக்கப்படும்.
 
----
+**Step 3 — Install / நிறுவு**
+> Open your file manager → go to Downloads → tap the APK file → tap **Install**  
+> கோப்பு மேலாளரைத் திறக்கவும் → Downloads → APK கோப்பை தட்டவும் → **நிறுவு** தட்டவும்
 
-## 📄 Release Notes
-
-### v1.0.0 (2026-11-29)
-- Full audit workflow from opening balances to signed PDF report
-- Bilingual Tamil / English throughout
-- Year close, carry-forward, locked-year guard, reopen
-- App Lock: PIN + biometric
-- Colourful UI with branded icon and splash screen
-- Per-screen bilingual help guides (first-time use)
-- 81 automated tests passing
+**Step 4 — Open & use / திறந்து பயன்படுத்தவும்**
+> Find "Milk Audit" in your app drawer and open it.  
+> உங்கள் ஆப்ஸ் பட்டியலில் "Milk Audit" ஐ கண்டுபிடித்து திறக்கவும்.
 
 ---
 
-## 🔒 Privacy & Security
+## ✨ What the app does — ஆப் என்ன செய்கிறது
 
-- **No internet permission** — the app cannot send any data anywhere
-- All audit data is stored only on your device
-- Backups are AES-256 encrypted when exported
-- Source code is kept in a private repository; only signed binaries are published here
+| Feature | Tamil |
+|---------|-------|
+| Manage multiple milk societies | பல பால் சங்கங்களை நிர்வகிக்கவும் |
+| Opening balances & year wizard | தொடக்க இருப்பு & ஆண்டு வழிகாட்டி |
+| Daily milk data entry | தினசரி பால் தரவு உள்ளீடு |
+| Day book & bank transactions | தினசரி ஏடு & வங்கி பரிவர்த்தனைகள் |
+| Union calculations | யூனியன் கணக்கீடுகள் |
+| Schedules 1–8 | அட்டவணைகள் 1–8 |
+| Statements: R&C, Trading, P&L, Balance Sheet | கூற்றுகள்: R&C, வர்த்தக, இலாப நட்டம், இருப்பு நிலை |
+| 20+ automated audit checks | 20+ தானியங்கி தணிக்கை சோதனைகள் |
+| PDF + Excel export (bilingual) | PDF + Excel ஏற்றுமதி (இருமொழி) |
+| Encrypted backup (.msar) | குறியாக்கப்பட்ட காப்புப்பிரதி (.msar) |
+| PIN + biometric app lock | PIN + பயோமெட்ரிக் பூட்டு |
+| Tamil / English / Bilingual toggle | தமிழ் / ஆங்கிலம் / இருமொழி மாற்றம் |
 
 ---
 
-*Tamil Nadu Milk Producers Co-operative Societies Audit Tool*  
-*தமிழ்நாடு பால் உற்பத்தியாளர் கூட்டுறவு சங்கங்கள் தணிக்கை கருவி*
+## 📋 Requirements — தேவைகள்
+
+- Android **8.0 or higher** (Android 8.0 அல்லது அதிகம்)
+- ~40 MB free storage (சேமிப்பிடம்)
+- **No internet needed** — works fully offline (இணையம் தேவையில்லை)
+
+---
+
+## 🖥️ Windows Desktop App
+
+> **Coming soon!** A Windows desktop version is currently being built.  
+> **விரைவில் வருகிறது!** Windows டெஸ்க்டாப் பதிப்பு தயாராகி வருகிறது.
+
+---
+
+## 🔒 Privacy — தனியுரிமை
+
+- The app has **no internet permission** — your data never leaves your device
+- All data stored only on your phone
+- Backups are **AES-256 encrypted**
+- ஆப்பிற்கு இணைய அனுமதி இல்லை — உங்கள் தரவு உங்கள் சாதனத்திலேயே இருக்கும்
+
+---
+
+## ❓ Problems installing? — நிறுவுவதில் சிக்கல்?
+
+If Android says **"App not installed"** or **"Blocked by Play Protect"**:
+1. Tap **More details** → **Install anyway**
+2. Or go to Settings → Security → **Google Play Protect** → turn off "Scan apps"
+
+Android **"ஆப் நிறுவப்படவில்லை"** என்று சொன்னால்:
+1. **மேலும் விவரங்கள்** → **எப்படியும் நிறுவு** தட்டவும்
+2. அல்லது Settings → Security → Play Protect → ஸ்கேன் ஆப்ஸ் அணைக்கவும்
+
+---
+
+*Tamil Nadu Milk Producers Co-operative Societies Audit Tool — v1.0.0*
